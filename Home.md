@@ -4,7 +4,7 @@ ForestRedisAPI allows you to easily communicate between servers using Redis. Lib
 
 # Getting started
 
-Make sure the server has ForestRedisAPI plugin installed. Otherwise, look at **[Standalone Usage](/standalone-usage)**.
+Make sure the server has ForestRedisAPI plugin installed. Otherwise, look at **[Standalone Usage](/ForestTechMC/ForestRedisAPI/wiki/Standalone-usage)**.
 
 ## Add ForestRedisAPI to your project 
 
